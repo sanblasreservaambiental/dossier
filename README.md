@@ -27,3 +27,7 @@ Todos los recursos (cuadernos, guías, concurso y galería) se enlazan a sus URL
 ## Lengua
 
 Todo el texto está en español de Canarias: *ustedes* en lugar de *vosotros* y léxico de las islas (*guagua*, *destiladera*…).
+
+## Estadísticas de visitas
+
+`analitica.js` es una copia del de `materiales`: aviso de cookies y Google Analytics 4 (`G-BWQFXFFCRZ`) solo con consentimiento, con «Privacidad» y «Cookies» en el pie. La política está en https://sanblasreservaambiental.org/materiales/privacidad.html. El correo HTML no lleva analítica (los programas de correo no ejecutan scripts).
